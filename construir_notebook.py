@@ -406,6 +406,14 @@ i = dif.abs().idxmax()
 print(f"Maior distância entre RSF de 17 variáveis e referência: {abs(dif[i]) * 100:.1f} acertos líquidos por 100 pacientes "
       f"no limiar de {dc.loc[i, 'Limiar']:.0%} (a favor da {'RSF' if dif[i] > 0 else 'referência'})")"""))
 
+C.append(md("""**Avaliação tradicional: curva ROC e matriz de confusão em 5 anos** (descritiva, fora do plano, sugerida na apresentação). Com censura, as duas precisam de cuidado: a curva ROC usa a versão dependente do tempo, com os mesmos pesos de censura do C de Uno (sua área é a AUC em 5 anos da tabela acima); a matriz de confusão exige um limiar (aqui, risco de 30% em 5 anos) e um desfecho conhecido em 5 anos, que falta para 89 pacientes censurados antes disso. Por isso ela aparece em duas versões: corrigida pela censura (contagens ponderadas, em 418 pacientes equivalentes) e só com quem tem desfecho conhecido (329 pacientes; exclui os censurados, o que seleciona pelo desfecho). A matriz depende do limiar e da calibração de cada modelo; a curva de decisão, adiante, avalia todos os limiares."""))
+C.append(code("""import avaliacao_tradicional as at
+from IPython.display import Image
+at.main()
+display(Image(R + "avaliacao_tradicional.png"))
+tr = ler("avaliacao_tradicional.csv")
+display(tr[["Modelo", "Versão", "AUC ROC 5 anos", "VP", "FN", "FP", "VN", "Sensibilidade", "Especificidade", "VPP", "VPN"]].round(3))"""))
+
 C.append(md("""**Subgrupo fora do treino.** Treino nos 312 randomizados e teste nos 106 não randomizados, que nenhum modelo viu. Com 17 variáveis é um teste de transporte, porque nove delas são imputadas nos 106."""))
 C.append(code("""sg = ler("subgrupo_independente.csv").set_index("Modelo").loc[ORDEM]
 display(sg[["C de Uno (5 anos)", "C de Uno IC95_inf", "C de Uno IC95_sup", "AUC (5 anos)", "Brier (5 anos)", "O/E (5 anos)"]].round(3))"""))

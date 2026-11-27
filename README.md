@@ -151,6 +151,10 @@ Leitura: **nenhum modelo teve ganho demonstrado** (nenhum intervalo exclui zero,
 
 *(a) a (c): calibração em cinco anos por quintis de risco previsto; (d) curva de decisão; (e) importância por permutação na RSF de 17 variáveis (a bilirrubina domina, com queda de 0,128 no C de Uno).*
 
+**Avaliação tradicional** (descritiva, sugerida na apresentação; `avaliacao_tradicional.py`). Curva ROC dependente do tempo em 5 anos, corrigida pela censura, e matriz de confusão do Cox de Mayo no limiar de risco de 30%. As curvas dos quatro modelos praticamente se sobrepõem; a matriz depende do limiar e da calibração de cada modelo, e as versões corrigida pela censura e só com desfecho conhecido estão em `resultados_sbcas/avaliacao_tradicional.csv`.
+
+![Curva ROC em 5 anos e matriz de confusão](resultados_sbcas/avaliacao_tradicional.png)
+
 **Subgrupo fora do treino** (treino nos 312, teste nos 106 não randomizados, com 42 eventos):
 
 | Modelo | C de Uno (IC 95%) | AUC 5 anos (IC 95%) | O/E 5 anos |
@@ -171,6 +175,9 @@ Os três modelos alternativos ficaram nominalmente à frente, sem nenhuma difere
 | Avaliar no próprio treino | RSF de 17 variáveis, no treino contra fora da partição (312) | C de Uno +0,043 |
 | Avaliar no próprio treino | Cox de Mayo, idem (312) | C de Uno +0,007 |
 | Vazamento do desfecho | XGBoost de 17 variáveis com e sem `N_Days` (418, três classes) | AUROC macro +0,034 |
+| Seleção de atributos com o teste (*feature selection*) | RSF de 5 variáveis da Figura 1(e) contra as 5 escolhidas só no treino de cada partição (418) | ΔC de Uno +0,008 contra -0,002 |
+
+Escolher variáveis pela importância medida nos pacientes de teste (seleção de atributos, etapa da *feature engineering*) elevou o ΔC de 0,004 a 0,010 nos quatro modelos testados; cobre urinário e estágio histológico, fora do modelo de Mayo, foram escolhidos no treino em 24 e 22 das 25 partições, e o melhor modelo com eles, um Cox de 8 variáveis, ficou em +0,013 (-0,007 a 0,032), sem ganho demonstrado. Detalhes em [`sbcas/VARIAVEIS_SELECIONADAS.md`](sbcas/VARIAVEIS_SELECIONADAS.md) (desvio D18).
 
 O maior ganho aparente, avaliar a floresta nos próprios pacientes de treino, é maior que todas as diferenças entre modelos (comparação de ordem de grandeza: as amostras diferem e o otimismo não tem intervalo).
 
@@ -192,7 +199,7 @@ A lição é de método: julgar o ganho do AM contra o modelo clínico pertinent
 
 ## 6. Plano, desvios e auditoria
 
-O plano foi registrado antes da análise de sobrevivência; há dezessete desvios, todos com data, motivo e commit em [`sbcas/DESVIOS.md`](sbcas/DESVIOS.md) e [`sbcas/CRONOLOGIA.md`](sbcas/CRONOLOGIA.md). O principal veio de uma auditoria do código feita por outro agente de IA (Codex, sem permissão para alterar o repositório; relatórios em [`auditoria/`](auditoria/) e [`AUDITORIA.md`](AUDITORIA.md)): na primeira execução, as florestas eram ajustadas com uma saída de risco diferente da avaliada; o procedimento foi corrigido e a análise repetida.
+O plano foi registrado antes da análise de sobrevivência; há dezoito desvios, todos com data, motivo e commit em [`sbcas/DESVIOS.md`](sbcas/DESVIOS.md) e [`sbcas/CRONOLOGIA.md`](sbcas/CRONOLOGIA.md). O principal veio de uma auditoria do código feita por outro agente de IA (Codex, sem permissão para alterar o repositório; relatórios em [`auditoria/`](auditoria/) e [`AUDITORIA.md`](AUDITORIA.md)): na primeira execução, as florestas eram ajustadas com uma saída de risco diferente da avaliada; o procedimento foi corrigido e a análise repetida.
 
 ---
 
@@ -228,7 +235,7 @@ Para os números deste README e do artigo, use as versões do `requirements.txt`
 |---|---|
 | `sobrevivencia.py` | Análise principal: modelos, validação cruzada aninhada, métricas, valor incremental e subgrupo |
 | `ic_desempenho.py`, `calibracao_figura.py`, `curva_decisao.py`, `importancia_permutacao.py`, `pressupostos_cox.py` | Teste t corrigido, calibração, curva de decisão, importância e riscos proporcionais |
-| `comparador_graf.py`, `mayo1989.py`, `sensibilidade_semente.py` | Análises posteriores ao plano (ganho aparente, fórmula de 1989, sementes do *bootstrap*) |
+| `comparador_graf.py`, `mayo1989.py`, `sensibilidade_semente.py`, `variaveis_selecionadas.py`, `avaliacao_tradicional.py` | Análises posteriores ao plano (ganho aparente, fórmula de 1989, sementes do *bootstrap*) |
 | `experimento.py`, `tabela_enquadramentos.py` | Carga dos dados e classificação em cinco anos (versão de outubro, inclusive o vazamento por `N_Days`) |
 | `construir_notebook.py`, `gerar_readme.py` | Geram o notebook e este README a partir do código e dos resultados |
 | `sbcas/` | Plano, desvios, cronologia, suplementar e o artigo em LaTeX (template SBC) |
