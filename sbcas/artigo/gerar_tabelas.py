@@ -148,6 +148,7 @@ def variaveis_selecionadas():
             "selRSFcinco": f(otim[2]), "selRSFcincoTeste": f(vi.loc[pares[2][0], "Diferença"]),
             "selRSFcincoTreino": f(vi.loc[pares[2][1], "Diferença"]),
             "selCobreVezes": str(int(top5["Copper"])), "selEstagioVezes": str(int(top5["Stage"])),
+            "selCoxCinco": f(vi.loc["Cox, 5 var. escolhidas no treino", "Diferença"]),
             "selCoxOito": f(c8["Diferença"]), "selCoxOitoInf": f(c8["ICBonf_inf"]), "selCoxOitoSup": f(c8["ICBonf_sup"])}
 
 
