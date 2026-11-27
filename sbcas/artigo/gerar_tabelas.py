@@ -132,6 +132,25 @@ def tabela_enquadramentos():
     return "\n".join(linhas)
 
 
+def variaveis_selecionadas():
+    """D18: seleção de atributos pela importância, com o teste (Fig. 1e) e dentro do treino de cada partição."""
+    vi = pd.read_csv(R / "variaveis_valor_incremental.csv")
+    vi = vi[vi["Métrica"] == "C de Uno (5 anos)"].set_index("Modelo")
+    pares = [("Cox, 5 var. (Fig. 1e)", "Cox, 5 var. escolhidas no treino"),
+             ("Cox, 8 var. (Mayo + cobre, estágio, ascite)", "Cox, 8 var. escolhidas no treino"),
+             ("RSF, 5 var. (Fig. 1e)", "RSF, 5 var. escolhidas no treino"),
+             ("RSF, 8 var. (Fig. 1e)", "RSF, 8 var. escolhidas no treino")]
+    otim = [vi.loc[a, "Diferença"] - vi.loc[b, "Diferença"] for a, b in pares]
+    esc = pd.read_csv(R / "variaveis_escolhas_por_particao.csv")
+    top5 = esc[[f"posição {i}" for i in range(1, 6)]].stack().value_counts()
+    c8 = vi.loc["Cox, 8 var. escolhidas no treino"]
+    return {"selOtimMin": f(min(otim)), "selOtimMax": f(max(otim)),
+            "selRSFcinco": f(otim[2]), "selRSFcincoTeste": f(vi.loc[pares[2][0], "Diferença"]),
+            "selRSFcincoTreino": f(vi.loc[pares[2][1], "Diferença"]),
+            "selCobreVezes": str(int(top5["Copper"])), "selEstagioVezes": str(int(top5["Stage"])),
+            "selCoxOito": f(c8["Diferença"]), "selCoxOitoInf": f(c8["ICBonf_inf"]), "selCoxOitoSup": f(c8["ICBonf_sup"])}
+
+
 def tabela_fontes():
     """G2: fontes de ganho aparente medidas nestes dados (cada linha muda uma só escolha de avaliação)."""
     da = pd.read_csv(R / "graf312_dentro_amostra.csv").set_index("Modelo")
@@ -343,6 +362,7 @@ def macros():
     # J1: valor exato do limite marcado com adaga na Tabela 3 (preenchido por tabela_leitura, que roda antes da 2a chamada)
     assert len(set(ADAGA)) <= 1, "mais de um limite com adaga: a legenda da Tabela 3 precisa citar todos"
     m["supAdaga"] = f(ADAGA[0], 5) if ADAGA else "--"
+    m.update(variaveis_selecionadas())  # D18
     with open(T / "numeros.tex", "w") as fh:
         fh.write("% Gerado por gerar_tabelas.py a partir de resultados_sbcas/. Não editar.\n")
         for k, v in m.items():
