@@ -269,6 +269,10 @@ Os três modelos alternativos ficaram nominalmente à frente, sem nenhuma difere
 
 Escolher variáveis pela importância medida nos pacientes de teste (seleção de atributos, etapa da *feature engineering*) elevou o ΔC de {M[selOtimMin]} a {M[selOtimMax]} nos quatro modelos testados; cobre urinário e estágio histológico, fora do modelo de Mayo, foram escolhidos no treino em {M[selCobreVezes]} e {M[selEstagioVezes]} das 25 partições, e o melhor modelo com eles, um Cox de 8 variáveis, ficou em +{M[selCoxOito]} ({M[selCoxOitoInf]} a {M[selCoxOitoSup]}), sem ganho demonstrado. Detalhes em [`sbcas/VARIAVEIS_SELECIONADAS.md`](sbcas/VARIAVEIS_SELECIONADAS.md) (desvio D18).
 
+![Seleção de atributos: tabela](resultados_sbcas/variaveis_tabela.png)
+
+![Seleção de atributos: ΔC de Uno por modelo](resultados_sbcas/variaveis_forest.png)
+
 O maior ganho aparente, avaliar a floresta nos próprios pacientes de treino, é maior que todas as diferenças entre modelos (comparação de ordem de grandeza: as amostras diferem e o otimismo não tem intervalo).
 
 ### 4.4 Classificação em cinco anos (versão de outubro)
