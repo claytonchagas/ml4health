@@ -1,0 +1,201 @@
+Modelo,Fold,variáveis,min_samples_split,min_samples_leaf,max_features,max_depth
+"Cox, 5 var. (Fig. 1e)",0,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",1,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",2,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",3,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",4,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",5,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",6,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",7,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",8,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",9,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",10,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",11,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",12,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",13,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",14,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",15,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",16,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",17,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",18,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",19,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",20,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",21,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",22,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",23,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 5 var. (Fig. 1e)",24,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",0,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",1,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",2,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",3,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",4,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",5,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",6,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",7,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",8,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",9,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",10,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",11,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",12,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",13,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",14,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",15,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",16,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",17,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",18,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",19,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",20,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",21,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",22,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",23,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"Cox, 8 var. (Mayo + cobre, estágio, ascite)",24,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",,,,
+"RSF, 5 var. (Fig. 1e)",0,"Bilirubin, Copper, Albumin, Stage, Edema",10.0,3.0,0.33,3.0
+"RSF, 5 var. (Fig. 1e)",1,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,10.0,0.33,8.0
+"RSF, 5 var. (Fig. 1e)",2,"Bilirubin, Copper, Albumin, Stage, Edema",20.0,5.0,0.33,3.0
+"RSF, 5 var. (Fig. 1e)",3,"Bilirubin, Copper, Albumin, Stage, Edema",6.0,15.0,0.33,4.0
+"RSF, 5 var. (Fig. 1e)",4,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,15.0,0.33,4.0
+"RSF, 5 var. (Fig. 1e)",5,"Bilirubin, Copper, Albumin, Stage, Edema",6.0,15.0,0.33,4.0
+"RSF, 5 var. (Fig. 1e)",6,"Bilirubin, Copper, Albumin, Stage, Edema",20.0,20.0,0.33,8.0
+"RSF, 5 var. (Fig. 1e)",7,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,20.0,0.33,8.0
+"RSF, 5 var. (Fig. 1e)",8,"Bilirubin, Copper, Albumin, Stage, Edema",20.0,3.0,0.33,4.0
+"RSF, 5 var. (Fig. 1e)",9,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,10.0,0.33,3.0
+"RSF, 5 var. (Fig. 1e)",10,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,10.0,0.33,4.0
+"RSF, 5 var. (Fig. 1e)",11,"Bilirubin, Copper, Albumin, Stage, Edema",6.0,15.0,0.33,8.0
+"RSF, 5 var. (Fig. 1e)",12,"Bilirubin, Copper, Albumin, Stage, Edema",6.0,10.0,0.33,3.0
+"RSF, 5 var. (Fig. 1e)",13,"Bilirubin, Copper, Albumin, Stage, Edema",6.0,20.0,0.33,3.0
+"RSF, 5 var. (Fig. 1e)",14,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,10.0,0.33,6.0
+"RSF, 5 var. (Fig. 1e)",15,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,20.0,0.33,4.0
+"RSF, 5 var. (Fig. 1e)",16,"Bilirubin, Copper, Albumin, Stage, Edema",6.0,15.0,0.33,6.0
+"RSF, 5 var. (Fig. 1e)",17,"Bilirubin, Copper, Albumin, Stage, Edema",10.0,20.0,0.33,6.0
+"RSF, 5 var. (Fig. 1e)",18,"Bilirubin, Copper, Albumin, Stage, Edema",10.0,3.0,0.33,3.0
+"RSF, 5 var. (Fig. 1e)",19,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,3.0,0.33,
+"RSF, 5 var. (Fig. 1e)",20,"Bilirubin, Copper, Albumin, Stage, Edema",10.0,3.0,0.33,3.0
+"RSF, 5 var. (Fig. 1e)",21,"Bilirubin, Copper, Albumin, Stage, Edema",20.0,3.0,0.5,6.0
+"RSF, 5 var. (Fig. 1e)",22,"Bilirubin, Copper, Albumin, Stage, Edema",10.0,10.0,0.33,8.0
+"RSF, 5 var. (Fig. 1e)",23,"Bilirubin, Copper, Albumin, Stage, Edema",10.0,3.0,1.0,
+"RSF, 5 var. (Fig. 1e)",24,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,15.0,0.33,8.0
+"RSF, 8 var. (Fig. 1e)",0,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,5.0,sqrt,4.0
+"RSF, 8 var. (Fig. 1e)",1,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,15.0,0.33,8.0
+"RSF, 8 var. (Fig. 1e)",2,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",40.0,3.0,sqrt,6.0
+"RSF, 8 var. (Fig. 1e)",3,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,15.0,0.33,4.0
+"RSF, 8 var. (Fig. 1e)",4,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,20.0,0.33,3.0
+"RSF, 8 var. (Fig. 1e)",5,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,10.0,sqrt,8.0
+"RSF, 8 var. (Fig. 1e)",6,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,3.0,0.33,6.0
+"RSF, 8 var. (Fig. 1e)",7,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",20.0,15.0,sqrt,4.0
+"RSF, 8 var. (Fig. 1e)",8,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,10.0,sqrt,6.0
+"RSF, 8 var. (Fig. 1e)",9,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,5.0,0.33,4.0
+"RSF, 8 var. (Fig. 1e)",10,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,30.0,sqrt,3.0
+"RSF, 8 var. (Fig. 1e)",11,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,5.0,sqrt,3.0
+"RSF, 8 var. (Fig. 1e)",12,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",20.0,3.0,0.5,4.0
+"RSF, 8 var. (Fig. 1e)",13,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,3.0,sqrt,8.0
+"RSF, 8 var. (Fig. 1e)",14,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",20.0,10.0,0.33,6.0
+"RSF, 8 var. (Fig. 1e)",15,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",20.0,5.0,sqrt,
+"RSF, 8 var. (Fig. 1e)",16,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,15.0,0.33,6.0
+"RSF, 8 var. (Fig. 1e)",17,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,5.0,sqrt,4.0
+"RSF, 8 var. (Fig. 1e)",18,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,3.0,sqrt,6.0
+"RSF, 8 var. (Fig. 1e)",19,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,5.0,0.33,3.0
+"RSF, 8 var. (Fig. 1e)",20,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,5.0,sqrt,
+"RSF, 8 var. (Fig. 1e)",21,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",6.0,20.0,0.33,3.0
+"RSF, 8 var. (Fig. 1e)",22,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",40.0,20.0,sqrt,6.0
+"RSF, 8 var. (Fig. 1e)",23,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",20.0,3.0,0.5,8.0
+"RSF, 8 var. (Fig. 1e)",24,"Bilirubin, Copper, Albumin, Stage, Edema, Ascites, Prothrombin, Age",10.0,20.0,0.33,6.0
+"Cox, 5 var. escolhidas no treino",0,"Bilirubin, Albumin, Prothrombin, Stage, Copper",,,,
+"RSF, 5 var. escolhidas no treino",0,"Bilirubin, Albumin, Prothrombin, Stage, Copper",20.0,3.0,0.33,8.0
+"Cox, 8 var. escolhidas no treino",0,"Bilirubin, Albumin, Prothrombin, Stage, Copper, Edema, Tryglicerides, Cholesterol",,,,
+"RSF, 8 var. escolhidas no treino",0,"Bilirubin, Albumin, Prothrombin, Stage, Copper, Edema, Tryglicerides, Cholesterol",20.0,5.0,1.0,6.0
+"Cox, 5 var. escolhidas no treino",1,"Bilirubin, Copper, Albumin, Stage, Ascites",,,,
+"RSF, 5 var. escolhidas no treino",1,"Bilirubin, Copper, Albumin, Stage, Ascites",40.0,10.0,0.33,4.0
+"Cox, 8 var. escolhidas no treino",1,"Bilirubin, Copper, Albumin, Stage, Ascites, Edema, Alk_Phos, SGOT",,,,
+"RSF, 8 var. escolhidas no treino",1,"Bilirubin, Copper, Albumin, Stage, Ascites, Edema, Alk_Phos, SGOT",40.0,15.0,sqrt,
+"Cox, 5 var. escolhidas no treino",2,"Bilirubin, Albumin, Ascites, Edema, Copper",,,,
+"RSF, 5 var. escolhidas no treino",2,"Bilirubin, Albumin, Ascites, Edema, Copper",20.0,5.0,0.33,3.0
+"Cox, 8 var. escolhidas no treino",2,"Bilirubin, Albumin, Ascites, Edema, Copper, Cholesterol, Age, Prothrombin",,,,
+"RSF, 8 var. escolhidas no treino",2,"Bilirubin, Albumin, Ascites, Edema, Copper, Cholesterol, Age, Prothrombin",40.0,3.0,sqrt,6.0
+"Cox, 5 var. escolhidas no treino",3,"Bilirubin, Copper, Albumin, Prothrombin, Stage",,,,
+"RSF, 5 var. escolhidas no treino",3,"Bilirubin, Copper, Albumin, Prothrombin, Stage",6.0,30.0,0.33,3.0
+"Cox, 8 var. escolhidas no treino",3,"Bilirubin, Copper, Albumin, Prothrombin, Stage, Ascites, Edema, Age",,,,
+"RSF, 8 var. escolhidas no treino",3,"Bilirubin, Copper, Albumin, Prothrombin, Stage, Ascites, Edema, Age",20.0,15.0,sqrt,8.0
+"Cox, 5 var. escolhidas no treino",4,"Bilirubin, Copper, Stage, Albumin, Hepatomegaly",,,,
+"RSF, 5 var. escolhidas no treino",4,"Bilirubin, Copper, Stage, Albumin, Hepatomegaly",40.0,15.0,0.33,4.0
+"Cox, 8 var. escolhidas no treino",4,"Bilirubin, Copper, Stage, Albumin, Hepatomegaly, SGOT, Tryglicerides, Prothrombin",,,,
+"RSF, 8 var. escolhidas no treino",4,"Bilirubin, Copper, Stage, Albumin, Hepatomegaly, SGOT, Tryglicerides, Prothrombin",10.0,20.0,0.33,3.0
+"Cox, 5 var. escolhidas no treino",5,"Bilirubin, Albumin, Copper, Stage, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",5,"Bilirubin, Albumin, Copper, Stage, Prothrombin",40.0,30.0,0.33,3.0
+"Cox, 8 var. escolhidas no treino",5,"Bilirubin, Albumin, Copper, Stage, Prothrombin, Tryglicerides, Age, Ascites",,,,
+"RSF, 8 var. escolhidas no treino",5,"Bilirubin, Albumin, Copper, Stage, Prothrombin, Tryglicerides, Age, Ascites",10.0,15.0,1.0,6.0
+"Cox, 5 var. escolhidas no treino",6,"Bilirubin, Albumin, Stage, Copper, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",6,"Bilirubin, Albumin, Stage, Copper, Prothrombin",6.0,30.0,0.33,4.0
+"Cox, 8 var. escolhidas no treino",6,"Bilirubin, Albumin, Stage, Copper, Prothrombin, SGOT, Edema, Hepatomegaly",,,,
+"RSF, 8 var. escolhidas no treino",6,"Bilirubin, Albumin, Stage, Copper, Prothrombin, SGOT, Edema, Hepatomegaly",10.0,5.0,0.33,3.0
+"Cox, 5 var. escolhidas no treino",7,"Bilirubin, Copper, Stage, Ascites, Albumin",,,,
+"RSF, 5 var. escolhidas no treino",7,"Bilirubin, Copper, Stage, Ascites, Albumin",6.0,30.0,0.33,6.0
+"Cox, 8 var. escolhidas no treino",7,"Bilirubin, Copper, Stage, Ascites, Albumin, Hepatomegaly, Age, Cholesterol",,,,
+"RSF, 8 var. escolhidas no treino",7,"Bilirubin, Copper, Stage, Ascites, Albumin, Hepatomegaly, Age, Cholesterol",20.0,15.0,sqrt,4.0
+"Cox, 5 var. escolhidas no treino",8,"Bilirubin, Copper, Stage, Albumin, Age",,,,
+"RSF, 5 var. escolhidas no treino",8,"Bilirubin, Copper, Stage, Albumin, Age",6.0,20.0,0.33,
+"Cox, 8 var. escolhidas no treino",8,"Bilirubin, Copper, Stage, Albumin, Age, Prothrombin, Ascites, Tryglicerides",,,,
+"RSF, 8 var. escolhidas no treino",8,"Bilirubin, Copper, Stage, Albumin, Age, Prothrombin, Ascites, Tryglicerides",10.0,15.0,0.33,4.0
+"Cox, 5 var. escolhidas no treino",9,"Bilirubin, Copper, Stage, Albumin, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",9,"Bilirubin, Copper, Stage, Albumin, Prothrombin",10.0,30.0,0.33,6.0
+"Cox, 8 var. escolhidas no treino",9,"Bilirubin, Copper, Stage, Albumin, Prothrombin, Edema, Ascites, Cholesterol",,,,
+"RSF, 8 var. escolhidas no treino",9,"Bilirubin, Copper, Stage, Albumin, Prothrombin, Edema, Ascites, Cholesterol",20.0,10.0,sqrt,
+"Cox, 5 var. escolhidas no treino",10,"Bilirubin, Albumin, Copper, Stage, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",10,"Bilirubin, Albumin, Copper, Stage, Prothrombin",20.0,20.0,0.33,8.0
+"Cox, 8 var. escolhidas no treino",10,"Bilirubin, Albumin, Copper, Stage, Prothrombin, Ascites, Edema, Cholesterol",,,,
+"RSF, 8 var. escolhidas no treino",10,"Bilirubin, Albumin, Copper, Stage, Prothrombin, Ascites, Edema, Cholesterol",20.0,5.0,0.33,4.0
+"Cox, 5 var. escolhidas no treino",11,"Bilirubin, Copper, Stage, Tryglicerides, Albumin",,,,
+"RSF, 5 var. escolhidas no treino",11,"Bilirubin, Copper, Stage, Tryglicerides, Albumin",6.0,10.0,0.5,8.0
+"Cox, 8 var. escolhidas no treino",11,"Bilirubin, Copper, Stage, Tryglicerides, Albumin, Prothrombin, Cholesterol, Platelets",,,,
+"RSF, 8 var. escolhidas no treino",11,"Bilirubin, Copper, Stage, Tryglicerides, Albumin, Prothrombin, Cholesterol, Platelets",10.0,30.0,sqrt,3.0
+"Cox, 5 var. escolhidas no treino",12,"Bilirubin, Stage, Edema, Albumin, Copper",,,,
+"RSF, 5 var. escolhidas no treino",12,"Bilirubin, Stage, Edema, Albumin, Copper",6.0,10.0,0.33,3.0
+"Cox, 8 var. escolhidas no treino",12,"Bilirubin, Stage, Edema, Albumin, Copper, Prothrombin, Ascites, Age",,,,
+"RSF, 8 var. escolhidas no treino",12,"Bilirubin, Stage, Edema, Albumin, Copper, Prothrombin, Ascites, Age",6.0,15.0,sqrt,3.0
+"Cox, 5 var. escolhidas no treino",13,"Bilirubin, Copper, Stage, Ascites, Albumin",,,,
+"RSF, 5 var. escolhidas no treino",13,"Bilirubin, Copper, Stage, Ascites, Albumin",6.0,30.0,0.33,
+"Cox, 8 var. escolhidas no treino",13,"Bilirubin, Copper, Stage, Ascites, Albumin, SGOT, Tryglicerides, Edema",,,,
+"RSF, 8 var. escolhidas no treino",13,"Bilirubin, Copper, Stage, Ascites, Albumin, SGOT, Tryglicerides, Edema",20.0,3.0,sqrt,6.0
+"Cox, 5 var. escolhidas no treino",14,"Bilirubin, Copper, Albumin, Prothrombin, Age",,,,
+"RSF, 5 var. escolhidas no treino",14,"Bilirubin, Copper, Albumin, Prothrombin, Age",6.0,15.0,sqrt,
+"Cox, 8 var. escolhidas no treino",14,"Bilirubin, Copper, Albumin, Prothrombin, Age, SGOT, Stage, Ascites",,,,
+"RSF, 8 var. escolhidas no treino",14,"Bilirubin, Copper, Albumin, Prothrombin, Age, SGOT, Stage, Ascites",20.0,10.0,0.33,6.0
+"Cox, 5 var. escolhidas no treino",15,"Bilirubin, Copper, Stage, Albumin, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",15,"Bilirubin, Copper, Stage, Albumin, Prothrombin",6.0,20.0,0.33,6.0
+"Cox, 8 var. escolhidas no treino",15,"Bilirubin, Copper, Stage, Albumin, Prothrombin, Ascites, Edema, SGOT",,,,
+"RSF, 8 var. escolhidas no treino",15,"Bilirubin, Copper, Stage, Albumin, Prothrombin, Ascites, Edema, SGOT",40.0,15.0,sqrt,8.0
+"Cox, 5 var. escolhidas no treino",16,"Bilirubin, Copper, Stage, Prothrombin, Ascites",,,,
+"RSF, 5 var. escolhidas no treino",16,"Bilirubin, Copper, Stage, Prothrombin, Ascites",6.0,10.0,0.33,3.0
+"Cox, 8 var. escolhidas no treino",16,"Bilirubin, Copper, Stage, Prothrombin, Ascites, Cholesterol, Albumin, Age",,,,
+"RSF, 8 var. escolhidas no treino",16,"Bilirubin, Copper, Stage, Prothrombin, Ascites, Cholesterol, Albumin, Age",20.0,3.0,sqrt,6.0
+"Cox, 5 var. escolhidas no treino",17,"Bilirubin, Copper, Albumin, Stage, Ascites",,,,
+"RSF, 5 var. escolhidas no treino",17,"Bilirubin, Copper, Albumin, Stage, Ascites",10.0,20.0,0.33,6.0
+"Cox, 8 var. escolhidas no treino",17,"Bilirubin, Copper, Albumin, Stage, Ascites, Prothrombin, Age, Edema",,,,
+"RSF, 8 var. escolhidas no treino",17,"Bilirubin, Copper, Albumin, Stage, Ascites, Prothrombin, Age, Edema",10.0,15.0,sqrt,8.0
+"Cox, 5 var. escolhidas no treino",18,"Bilirubin, Albumin, Stage, Age, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",18,"Bilirubin, Albumin, Stage, Age, Prothrombin",40.0,10.0,0.33,8.0
+"Cox, 8 var. escolhidas no treino",18,"Bilirubin, Albumin, Stage, Age, Prothrombin, Ascites, Edema, SGOT",,,,
+"RSF, 8 var. escolhidas no treino",18,"Bilirubin, Albumin, Stage, Age, Prothrombin, Ascites, Edema, SGOT",10.0,3.0,sqrt,
+"Cox, 5 var. escolhidas no treino",19,"Bilirubin, Copper, Albumin, Stage, Edema",,,,
+"RSF, 5 var. escolhidas no treino",19,"Bilirubin, Copper, Albumin, Stage, Edema",40.0,3.0,0.33,
+"Cox, 8 var. escolhidas no treino",19,"Bilirubin, Copper, Albumin, Stage, Edema, Prothrombin, Ascites, Tryglicerides",,,,
+"RSF, 8 var. escolhidas no treino",19,"Bilirubin, Copper, Albumin, Stage, Edema, Prothrombin, Ascites, Tryglicerides",6.0,5.0,0.5,4.0
+"Cox, 5 var. escolhidas no treino",20,"Bilirubin, Stage, Albumin, Copper, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",20,"Bilirubin, Stage, Albumin, Copper, Prothrombin",20.0,3.0,sqrt,6.0
+"Cox, 8 var. escolhidas no treino",20,"Bilirubin, Stage, Albumin, Copper, Prothrombin, Ascites, Hepatomegaly, Age",,,,
+"RSF, 8 var. escolhidas no treino",20,"Bilirubin, Stage, Albumin, Copper, Prothrombin, Ascites, Hepatomegaly, Age",40.0,5.0,sqrt,6.0
+"Cox, 5 var. escolhidas no treino",21,"Bilirubin, Copper, Stage, Albumin, Prothrombin",,,,
+"RSF, 5 var. escolhidas no treino",21,"Bilirubin, Copper, Stage, Albumin, Prothrombin",6.0,30.0,0.33,3.0
+"Cox, 8 var. escolhidas no treino",21,"Bilirubin, Copper, Stage, Albumin, Prothrombin, Edema, Ascites, Hepatomegaly",,,,
+"RSF, 8 var. escolhidas no treino",21,"Bilirubin, Copper, Stage, Albumin, Prothrombin, Edema, Ascites, Hepatomegaly",20.0,5.0,sqrt,3.0
+"Cox, 5 var. escolhidas no treino",22,"Bilirubin, Copper, Albumin, Stage, Ascites",,,,
+"RSF, 5 var. escolhidas no treino",22,"Bilirubin, Copper, Albumin, Stage, Ascites",40.0,20.0,0.33,
+"Cox, 8 var. escolhidas no treino",22,"Bilirubin, Copper, Albumin, Stage, Ascites, Cholesterol, Prothrombin, Edema",,,,
+"RSF, 8 var. escolhidas no treino",22,"Bilirubin, Copper, Albumin, Stage, Ascites, Cholesterol, Prothrombin, Edema",20.0,5.0,sqrt,6.0
+"Cox, 5 var. escolhidas no treino",23,"Bilirubin, Copper, Albumin, Ascites, Edema",,,,
+"RSF, 5 var. escolhidas no treino",23,"Bilirubin, Copper, Albumin, Ascites, Edema",10.0,10.0,0.33,4.0
+"Cox, 8 var. escolhidas no treino",23,"Bilirubin, Copper, Albumin, Ascites, Edema, Stage, Age, Cholesterol",,,,
+"RSF, 8 var. escolhidas no treino",23,"Bilirubin, Copper, Albumin, Ascites, Edema, Stage, Age, Cholesterol",20.0,3.0,1.0,
+"Cox, 5 var. escolhidas no treino",24,"Bilirubin, Copper, Prothrombin, Stage, Edema",,,,
+"RSF, 5 var. escolhidas no treino",24,"Bilirubin, Copper, Prothrombin, Stage, Edema",40.0,15.0,0.33,8.0
+"Cox, 8 var. escolhidas no treino",24,"Bilirubin, Copper, Prothrombin, Stage, Edema, Albumin, Age, Alk_Phos",,,,
+"RSF, 8 var. escolhidas no treino",24,"Bilirubin, Copper, Prothrombin, Stage, Edema, Albumin, Age, Alk_Phos",10.0,15.0,sqrt,8.0

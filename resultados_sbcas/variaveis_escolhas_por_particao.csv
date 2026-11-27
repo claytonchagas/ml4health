@@ -1,0 +1,26 @@
+Fold,posição 1,posição 2,posição 3,posição 4,posição 5,posição 6,posição 7,posição 8,posição 9,posição 10,posição 11,posição 12,posição 13,posição 14,posição 15,posição 16,posição 17
+0,Bilirubin,Albumin,Prothrombin,Stage,Copper,Edema,Tryglicerides,Cholesterol,SGOT,Age,Hepatomegaly,Ascites,Alk_Phos,Drug_Dpen,Sex_M,Spiders,Platelets
+1,Bilirubin,Copper,Albumin,Stage,Ascites,Edema,Alk_Phos,SGOT,Age,Prothrombin,Tryglicerides,Cholesterol,Platelets,Sex_M,Spiders,Hepatomegaly,Drug_Dpen
+2,Bilirubin,Albumin,Ascites,Edema,Copper,Cholesterol,Age,Prothrombin,Stage,Tryglicerides,Sex_M,Spiders,SGOT,Drug_Dpen,Platelets,Alk_Phos,Hepatomegaly
+3,Bilirubin,Copper,Albumin,Prothrombin,Stage,Ascites,Edema,Age,Alk_Phos,SGOT,Sex_M,Spiders,Drug_Dpen,Tryglicerides,Hepatomegaly,Cholesterol,Platelets
+4,Bilirubin,Copper,Stage,Albumin,Hepatomegaly,SGOT,Tryglicerides,Prothrombin,Cholesterol,Age,Alk_Phos,Ascites,Drug_Dpen,Edema,Sex_M,Spiders,Platelets
+5,Bilirubin,Albumin,Copper,Stage,Prothrombin,Tryglicerides,Age,Ascites,Edema,Alk_Phos,SGOT,Platelets,Sex_M,Cholesterol,Drug_Dpen,Hepatomegaly,Spiders
+6,Bilirubin,Albumin,Stage,Copper,Prothrombin,SGOT,Edema,Hepatomegaly,Tryglicerides,Age,Alk_Phos,Cholesterol,Sex_M,Drug_Dpen,Spiders,Ascites,Platelets
+7,Bilirubin,Copper,Stage,Ascites,Albumin,Hepatomegaly,Age,Cholesterol,Edema,Platelets,Alk_Phos,Tryglicerides,Prothrombin,Drug_Dpen,Sex_M,SGOT,Spiders
+8,Bilirubin,Copper,Stage,Albumin,Age,Prothrombin,Ascites,Tryglicerides,Edema,Cholesterol,SGOT,Platelets,Spiders,Drug_Dpen,Alk_Phos,Sex_M,Hepatomegaly
+9,Bilirubin,Copper,Stage,Albumin,Prothrombin,Edema,Ascites,Cholesterol,Age,Hepatomegaly,SGOT,Drug_Dpen,Sex_M,Spiders,Alk_Phos,Tryglicerides,Platelets
+10,Bilirubin,Albumin,Copper,Stage,Prothrombin,Ascites,Edema,Cholesterol,Age,Hepatomegaly,Sex_M,Drug_Dpen,SGOT,Alk_Phos,Spiders,Tryglicerides,Platelets
+11,Bilirubin,Copper,Stage,Tryglicerides,Albumin,Prothrombin,Cholesterol,Platelets,Edema,Spiders,Ascites,Hepatomegaly,Alk_Phos,Drug_Dpen,SGOT,Age,Sex_M
+12,Bilirubin,Stage,Edema,Albumin,Copper,Prothrombin,Ascites,Age,Hepatomegaly,Sex_M,Drug_Dpen,Alk_Phos,Spiders,Cholesterol,Tryglicerides,SGOT,Platelets
+13,Bilirubin,Copper,Stage,Ascites,Albumin,SGOT,Tryglicerides,Edema,Cholesterol,Age,Prothrombin,Hepatomegaly,Alk_Phos,Spiders,Sex_M,Drug_Dpen,Platelets
+14,Bilirubin,Copper,Albumin,Prothrombin,Age,SGOT,Stage,Ascites,Edema,Cholesterol,Drug_Dpen,Sex_M,Tryglicerides,Hepatomegaly,Platelets,Alk_Phos,Spiders
+15,Bilirubin,Copper,Stage,Albumin,Prothrombin,Ascites,Edema,SGOT,Age,Hepatomegaly,Spiders,Tryglicerides,Drug_Dpen,Alk_Phos,Cholesterol,Sex_M,Platelets
+16,Bilirubin,Copper,Stage,Prothrombin,Ascites,Cholesterol,Albumin,Age,Tryglicerides,Edema,SGOT,Alk_Phos,Hepatomegaly,Spiders,Sex_M,Drug_Dpen,Platelets
+17,Bilirubin,Copper,Albumin,Stage,Ascites,Prothrombin,Age,Edema,Tryglicerides,Platelets,Hepatomegaly,Cholesterol,Sex_M,Drug_Dpen,Alk_Phos,Spiders,SGOT
+18,Bilirubin,Albumin,Stage,Age,Prothrombin,Ascites,Edema,SGOT,Copper,Hepatomegaly,Cholesterol,Alk_Phos,Drug_Dpen,Tryglicerides,Sex_M,Spiders,Platelets
+19,Bilirubin,Copper,Albumin,Stage,Edema,Prothrombin,Ascites,Tryglicerides,Cholesterol,Alk_Phos,Age,Drug_Dpen,Hepatomegaly,Spiders,Platelets,Sex_M,SGOT
+20,Bilirubin,Stage,Albumin,Copper,Prothrombin,Ascites,Hepatomegaly,Age,Edema,SGOT,Sex_M,Drug_Dpen,Cholesterol,Tryglicerides,Alk_Phos,Spiders,Platelets
+21,Bilirubin,Copper,Stage,Albumin,Prothrombin,Edema,Ascites,Hepatomegaly,Drug_Dpen,Age,Cholesterol,Sex_M,SGOT,Tryglicerides,Spiders,Alk_Phos,Platelets
+22,Bilirubin,Copper,Albumin,Stage,Ascites,Cholesterol,Prothrombin,Edema,Tryglicerides,Age,Alk_Phos,SGOT,Hepatomegaly,Drug_Dpen,Sex_M,Spiders,Platelets
+23,Bilirubin,Copper,Albumin,Ascites,Edema,Stage,Age,Cholesterol,Prothrombin,Alk_Phos,SGOT,Platelets,Drug_Dpen,Hepatomegaly,Sex_M,Tryglicerides,Spiders
+24,Bilirubin,Copper,Prothrombin,Stage,Edema,Albumin,Age,Alk_Phos,Tryglicerides,Cholesterol,Ascites,Hepatomegaly,Spiders,Sex_M,SGOT,Platelets,Drug_Dpen

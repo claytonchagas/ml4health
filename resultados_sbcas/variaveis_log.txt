@@ -1,0 +1,64 @@
+09:51:57 partições conferidas com particoes.csv | copia local de survival::pbc (espelho do UCI 878), SHA-256 797ea9b6abfe...
+09:51:59 Cox, 5 var. (Fig. 1e): C de Uno médio 0.849 (2 s)
+09:52:01 Cox, 8 var. (Mayo + cobre, estágio, ascite): C de Uno médio 0.850 (2 s)
+10:17:48 RSF, 5 var. (Fig. 1e): C de Uno médio 0.841 (1547 s)
+10:47:49 RSF, 8 var. (Fig. 1e): C de Uno médio 0.840 (1802 s)
+10:50:33 partição 0: top 8 no treino = Bilirubin, Albumin, Prothrombin, Stage, Copper, Edema, Tryglicerides, Cholesterol (164 s acumulados)
+10:53:11 partição 1: top 8 no treino = Bilirubin, Copper, Albumin, Stage, Ascites, Edema, Alk_Phos, SGOT (322 s acumulados)
+10:55:40 partição 2: top 8 no treino = Bilirubin, Albumin, Ascites, Edema, Copper, Cholesterol, Age, Prothrombin (471 s acumulados)
+10:58:09 partição 3: top 8 no treino = Bilirubin, Copper, Albumin, Prothrombin, Stage, Ascites, Edema, Age (620 s acumulados)
+11:00:41 partição 4: top 8 no treino = Bilirubin, Copper, Stage, Albumin, Hepatomegaly, SGOT, Tryglicerides, Prothrombin (772 s acumulados)
+11:03:14 partição 5: top 8 no treino = Bilirubin, Albumin, Copper, Stage, Prothrombin, Tryglicerides, Age, Ascites (924 s acumulados)
+11:05:43 partição 6: top 8 no treino = Bilirubin, Albumin, Stage, Copper, Prothrombin, SGOT, Edema, Hepatomegaly (1073 s acumulados)
+11:08:16 partição 7: top 8 no treino = Bilirubin, Copper, Stage, Ascites, Albumin, Hepatomegaly, Age, Cholesterol (1227 s acumulados)
+11:10:48 partição 8: top 8 no treino = Bilirubin, Copper, Stage, Albumin, Age, Prothrombin, Ascites, Tryglicerides (1379 s acumulados)
+11:13:22 partição 9: top 8 no treino = Bilirubin, Copper, Stage, Albumin, Prothrombin, Edema, Ascites, Cholesterol (1533 s acumulados)
+11:15:54 partição 10: top 8 no treino = Bilirubin, Albumin, Copper, Stage, Prothrombin, Ascites, Edema, Cholesterol (1685 s acumulados)
+11:18:33 partição 11: top 8 no treino = Bilirubin, Copper, Stage, Tryglicerides, Albumin, Prothrombin, Cholesterol, Platelets (1844 s acumulados)
+11:20:56 partição 12: top 8 no treino = Bilirubin, Stage, Edema, Albumin, Copper, Prothrombin, Ascites, Age (1986 s acumulados)
+11:23:25 partição 13: top 8 no treino = Bilirubin, Copper, Stage, Ascites, Albumin, SGOT, Tryglicerides, Edema (2135 s acumulados)
+11:25:53 partição 14: top 8 no treino = Bilirubin, Copper, Albumin, Prothrombin, Age, SGOT, Stage, Ascites (2284 s acumulados)
+11:28:14 partição 15: top 8 no treino = Bilirubin, Copper, Stage, Albumin, Prothrombin, Ascites, Edema, SGOT (2425 s acumulados)
+11:30:37 partição 16: top 8 no treino = Bilirubin, Copper, Stage, Prothrombin, Ascites, Cholesterol, Albumin, Age (2568 s acumulados)
+11:33:03 partição 17: top 8 no treino = Bilirubin, Copper, Albumin, Stage, Ascites, Prothrombin, Age, Edema (2714 s acumulados)
+11:35:31 partição 18: top 8 no treino = Bilirubin, Albumin, Stage, Age, Prothrombin, Ascites, Edema, SGOT (2862 s acumulados)
+11:38:04 partição 19: top 8 no treino = Bilirubin, Copper, Albumin, Stage, Edema, Prothrombin, Ascites, Tryglicerides (3014 s acumulados)
+11:40:36 partição 20: top 8 no treino = Bilirubin, Stage, Albumin, Copper, Prothrombin, Ascites, Hepatomegaly, Age (3166 s acumulados)
+11:43:14 partição 21: top 8 no treino = Bilirubin, Copper, Stage, Albumin, Prothrombin, Edema, Ascites, Hepatomegaly (3324 s acumulados)
+11:45:47 partição 22: top 8 no treino = Bilirubin, Copper, Albumin, Stage, Ascites, Cholesterol, Prothrombin, Edema (3477 s acumulados)
+11:48:33 partição 23: top 8 no treino = Bilirubin, Copper, Albumin, Ascites, Edema, Stage, Age, Cholesterol (3644 s acumulados)
+11:51:20 partição 24: top 8 no treino = Bilirubin, Copper, Prothrombin, Stage, Edema, Albumin, Age, Alk_Phos (3811 s acumulados)
+12:03:46 
+                                            C de Uno (5 anos)        AUC (5 anos)        Brier (5 anos)       
+                                                         mean    std         mean    std           mean    std
+Modelo                                                                                                        
+Cox, 5 var. (Fig. 1e)                                   0.849  0.025        0.908  0.029          0.120  0.019
+Cox, 8 var. (Mayo + cobre, estágio, ascite)             0.850  0.025        0.907  0.031          0.120  0.020
+RSF, 5 var. (Fig. 1e)                                   0.841  0.028        0.899  0.035          0.131  0.016
+RSF, 8 var. (Fig. 1e)                                   0.840  0.027        0.892  0.031          0.131  0.017
+Cox, 5 var. escolhidas no treino                        0.835  0.028        0.895  0.034          0.128  0.021
+RSF, 5 var. escolhidas no treino                        0.827  0.030        0.880  0.037          0.140  0.016
+Cox, 8 var. escolhidas no treino                        0.843  0.026        0.900  0.031          0.124  0.019
+RSF, 8 var. escolhidas no treino                        0.830  0.032        0.883  0.037          0.136  0.017
+12:03:46 
+                                         Modelo  Diferença  ICBonf_inf  ICBonf_sup
+0                         Cox, 5 var. (Fig. 1e)     0.0148     -0.0074      0.0376
+2   Cox, 8 var. (Mayo + cobre, estágio, ascite)     0.0171     -0.0013      0.0342
+4                         RSF, 5 var. (Fig. 1e)     0.0078     -0.0224      0.0345
+6                         RSF, 8 var. (Fig. 1e)     0.0067     -0.0178      0.0301
+8              Cox, 5 var. escolhidas no treino     0.0062     -0.0176      0.0286
+10             Cox, 8 var. escolhidas no treino     0.0132     -0.0066      0.0317
+12             RSF, 5 var. escolhidas no treino    -0.0024     -0.0318      0.0246
+14             RSF, 8 var. escolhidas no treino    -0.0027     -0.0283      0.0202
+12:03:46 
+                                        Modelo  Δ médio por partição  IC Bonferroni inf  IC Bonferroni sup
+0                        Cox, 5 var. (Fig. 1e)                0.0153            -0.0152             0.0457
+1  Cox, 8 var. (Mayo + cobre, estágio, ascite)                0.0164            -0.0142             0.0470
+2                        RSF, 5 var. (Fig. 1e)                0.0075            -0.0304             0.0453
+3                        RSF, 8 var. (Fig. 1e)                0.0068            -0.0247             0.0382
+4             Cox, 5 var. escolhidas no treino                0.0020            -0.0308             0.0348
+5             Cox, 8 var. escolhidas no treino                0.0102            -0.0205             0.0409
+6             RSF, 5 var. escolhidas no treino               -0.0061            -0.0438             0.0317
+7             RSF, 8 var. escolhidas no treino               -0.0034            -0.0402             0.0334
+12:03:46 vezes no top 5 do treino (25 partições): {'Bilirubin': 25, 'Copper': 24, 'Albumin': 23, 'Stage': 22, 'Prothrombin': 13, 'Ascites': 8, 'Edema': 5, 'Age': 3, 'Hepatomegaly': 1, 'Tryglicerides': 1}
+12:03:46 FIM em 158 s
