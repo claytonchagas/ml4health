@@ -116,6 +116,7 @@ MODELO = r"""# O aprendizado de máquina supera o modelo clínico? Um estudo de 
 | Material | Onde está |
 |---|---|
 | Notebook de demonstração | [`ml4health_cbp_mayo.ipynb`](ml4health_cbp_mayo.ipynb) (botão acima para abrir no Colab) |
+| Artigo final da disciplina (template SBC, com autoria) | [`sbcas/artigo/artigo_disciplina_TCC00367.pdf`](sbcas/artigo/artigo_disciplina_TCC00367.pdf) |
 | Artigo (template SBC, versão anonimizada para revisão) | [`sbcas/artigo/main.pdf`](sbcas/artigo/main.pdf) |
 | Plano de análise registrado em 01/11/2026 | [`sbcas/PLANO_ANALISE.md`](sbcas/PLANO_ANALISE.md) |
 | Desvios do plano e cronologia dos commits | [`sbcas/DESVIOS.md`](sbcas/DESVIOS.md), [`sbcas/CRONOLOGIA.md`](sbcas/CRONOLOGIA.md) |
